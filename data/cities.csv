@@ -1,0 +1,19 @@
+city,name,tier,rent,utilities_internet,food,transport,other,monthly_total_thb,daily_avg_30_thb
+bangkok,Bangkok,budget,12000,2500,9000,2500,4000,30000,1000.0
+bangkok,Bangkok,standard,24000,3500,15000,4000,8000,54500,1816.67
+bangkok,Bangkok,comfort,45000,5000,26000,7000,15000,98000,3266.67
+chiang-mai,Chiang Mai,budget,8000,2000,7500,2000,3500,23000,766.67
+chiang-mai,Chiang Mai,standard,15000,2800,12000,3000,6000,38800,1293.33
+chiang-mai,Chiang Mai,comfort,28000,4000,20000,5000,11000,68000,2266.67
+phuket,Phuket,budget,14000,2800,10000,3500,4500,34800,1160.0
+phuket,Phuket,standard,26000,4000,16000,5000,8500,59500,1983.33
+phuket,Phuket,comfort,50000,5500,28000,8000,16000,107500,3583.33
+pattaya,Pattaya,budget,9500,2400,8500,2500,4000,26900,896.67
+pattaya,Pattaya,standard,18000,3200,14000,3500,7500,46200,1540.0
+pattaya,Pattaya,comfort,34000,4500,23000,6000,14000,81500,2716.67
+hua-hin,Hua Hin,budget,9000,2200,8000,2500,3500,25200,840.0
+hua-hin,Hua Hin,standard,17000,3000,13000,3500,6500,43000,1433.33
+hua-hin,Hua Hin,comfort,32000,4500,21000,5500,12000,75000,2500.0
+koh-samui,Koh Samui,budget,13000,2800,9500,3500,4500,33300,1110.0
+koh-samui,Koh Samui,standard,24000,3800,15500,4500,8000,55800,1860.0
+koh-samui,Koh Samui,comfort,46000,5200,26000,7500,15000,99700,3323.33

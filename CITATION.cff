@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Thailand Living Cost Dataset & Monthly THB Calculator"
+message: "If you use this cost-of-living dataset or calculator, please cite it as below."
+type: dataset
+authors:
+  - name: "ThaiVisa.net"
+    website: "https://thaivisa.net/"
+repository-code: "https://github.com/ThaiVisa/thailand-living-cost-dataset"
+url: "https://thaivisa.net/tools/cost-of-living/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - thailand
+  - cost-of-living
+  - open-data
+  - expat

@@ -1,0 +1,29 @@
+{
+  "title": "Thailand Living Cost Dataset & Monthly THB Budget Calculator (6 Cities, 3 Tiers)",
+  "upload_type": "dataset",
+  "description": "<p>Structured open dataset (CSV & JSON) of monthly THB cost-of-living planning baselines across 6 Thailand cities (Bangkok, Chiang Mai, Phuket, Pattaya, Hua Hin, Koh Samui) and 3 tiers (budget, standard, comfort), paired with a zero-dependency ES Modules & TypeScript calculator.</p><p>Maintained by <a href=\"https://thaivisa.net/tools/cost-of-living/\">ThaiVisa.net</a>.</p>",
+  "creators": [
+    {
+      "name": "ThaiVisa.net",
+      "affiliation": "ThaiVisa.net"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Thailand",
+    "cost of living",
+    "Bangkok",
+    "Chiang Mai",
+    "Phuket",
+    "expat budget",
+    "open data",
+    "TypeScript"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thaivisa.net/tools/cost-of-living/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}

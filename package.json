@@ -1,0 +1,51 @@
+{
+  "name": "thailand-living-cost-dataset",
+  "version": "1.0.0",
+  "description": "Zero-dependency Thailand monthly cost-of-living calculator (THB) and 6-city expat/nomad baseline dataset (Bangkok, Chiang Mai, Phuket, Pattaya, Hua Hin, Koh Samui).",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./data/cities.json": "./data/cities.json"
+  },
+  "files": [
+    "src/",
+    "data/",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "thailand",
+    "cost-of-living",
+    "bangkok",
+    "chiang-mai",
+    "phuket",
+    "expat",
+    "digital-nomad",
+    "thb",
+    "open-data",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "homepage": "https://thaivisa.net/tools/cost-of-living/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThaiVisa/thailand-living-cost-dataset.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThaiVisa/thailand-living-cost-dataset/issues"
+  },
+  "author": "ThaiVisa.net (https://thaivisa.net/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
